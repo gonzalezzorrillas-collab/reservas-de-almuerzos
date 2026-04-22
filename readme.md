@@ -10,7 +10,7 @@ Este proyecto consiste en la creación de un restaurante innovador que integra l
 - netlify (aqui se subio el proyecto)
 
 ## estructura del proyecto
-
+```
 RESERVAS DE ALMUERZOS/
 │
 ├── evidencias/
@@ -25,6 +25,7 @@ RESERVAS DE ALMUERZOS/
 ├── script.js
 ├── style.css
 └── readme.md
+```
 
 ## explicacion tecnica 
 
